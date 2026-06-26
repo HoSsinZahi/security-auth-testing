@@ -1,0 +1,26 @@
+{
+  "name": "security-auth-testing",
+  "version": "1.0.0",
+  "description": "Beginner-friendly cybersecurity testing project for secure authentication, password hashing, JWT authorization, and automated tests.",
+  "main": "src/solve.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "security",
+    "authentication",
+    "jwt",
+    "bcrypt",
+    "jest"
+  ],
+  "author": "EL HOUSSINE ZAHI",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
